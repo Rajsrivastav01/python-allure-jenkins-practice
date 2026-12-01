@@ -1,3 +1,0 @@
-Input: 5 + 3
-Expected: 2
-Actual: 2

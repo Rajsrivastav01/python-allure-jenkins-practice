@@ -1,3 +1,0 @@
-Input: 7 + 7
-Expected: 0
-Actual: 0
