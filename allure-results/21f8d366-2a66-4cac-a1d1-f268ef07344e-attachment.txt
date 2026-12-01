@@ -1,2 +1,0 @@
-First number: 7
-Second number: 7

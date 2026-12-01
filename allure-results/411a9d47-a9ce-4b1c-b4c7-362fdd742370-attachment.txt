@@ -1,2 +1,0 @@
-First number: 2
-Second number: 2
